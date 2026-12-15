@@ -1,0 +1,241 @@
+/* =========================================
+STUDENT VERIFICATION PAGE
+========================================= */
+
+.verification-page {
+padding: 40px 0;
+background: #f8fafc;
+min-height: 80vh;
+}
+
+.verification-container {
+max-width: 650px;
+margin: 0 auto;
+}
+
+/* =========================================
+PAGE HEADER
+========================================= */
+
+.verification-header {
+margin-bottom: 25px;
+}
+
+.verification-header h1 {
+margin: 0 0 8px;
+font-size: 28px;
+color: #1f2937;
+}
+
+.verification-header p {
+margin: 0;
+color: #6b7280;
+font-size: 15px;
+}
+
+/* =========================================
+SUCCESS / ERROR MESSAGE
+========================================= */
+
+.verification-message {
+padding: 13px 16px;
+border-radius: 8px;
+margin-bottom: 20px;
+font-size: 14px;
+}
+
+.verification-message.success {
+background: #dcfce7;
+color: #166534;
+border: 1px solid #bbf7d0;
+}
+
+.verification-message.error {
+background: #fee2e2;
+color: #991b1b;
+border: 1px solid #fecaca;
+}
+
+/* =========================================
+VERIFICATION FORM
+========================================= */
+
+.verification-form {
+background: #ffffff;
+padding: 30px;
+
+
+border: 1px solid #e5e7eb;
+border-radius: 12px;
+
+box-sizing: border-box;
+
+
+}
+
+/* =========================================
+FORM GROUP
+========================================= */
+
+.form-group {
+margin-bottom: 20px;
+}
+
+.form-group label {
+display: block;
+
+
+margin-bottom: 8px;
+
+color: #374151;
+
+font-size: 14px;
+font-weight: 600;
+
+
+}
+
+.form-group input {
+width: 100%;
+
+
+padding: 12px 14px;
+
+border: 1px solid #d1d5db;
+border-radius: 8px;
+
+background: #ffffff;
+
+color: #1f2937;
+
+font-family: inherit;
+font-size: 15px;
+
+box-sizing: border-box;
+
+outline: none;
+
+transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+
+
+}
+
+.form-group input::placeholder {
+color: #9ca3af;
+}
+
+.form-group input:focus {
+border-color: #2563eb;
+
+
+box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.1);
+
+
+}
+
+/* =========================================
+SUBMIT BUTTON
+========================================= */
+
+.verification-btn {
+width: 100%;
+
+
+padding: 12px 20px;
+
+background: #2563eb;
+color: #ffffff;
+
+border: none;
+border-radius: 8px;
+
+font-family: inherit;
+font-size: 15px;
+font-weight: 600;
+
+cursor: pointer;
+
+transition: background 0.2s;
+
+
+}
+
+.verification-btn:hover {
+background: #1d4ed8;
+}
+
+/* =========================================
+VERIFICATION NOTE
+========================================= */
+
+.verification-note {
+margin-top: 25px;
+
+padding: 20px;
+
+background: #eff6ff;
+
+border: 1px solid #dbeafe;
+border-radius: 10px;
+
+
+}
+
+.verification-note strong {
+display: block;
+
+
+margin-bottom: 8px;
+
+color: #1e3a8a;
+
+font-size: 15px;
+
+
+}
+
+.verification-note p {
+margin: 0;
+
+
+color: #4b5563;
+
+font-size: 14px;
+
+line-height: 1.6;
+
+
+}
+
+/* =========================================
+MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+
+.verification-page {
+    padding: 25px 15px;
+}
+
+.verification-container {
+    width: 100%;
+}
+
+.verification-header h1 {
+    font-size: 24px;
+}
+
+.verification-form {
+    padding: 20px;
+}
+
+.verification-note {
+    padding: 18px;
+}
+
+
+}

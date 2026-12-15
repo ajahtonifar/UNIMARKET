@@ -1,0 +1,158 @@
+.conversation-page {
+    padding: 60px 0;
+    background: #f8fafc;
+    min-height: 80vh;
+}
+
+.conversation-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.conversation-header {
+    padding: 25px 30px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.back-messages-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-messages-link:hover {
+    text-decoration: underline;
+}
+
+.conversation-header h1 {
+    margin: 0 0 8px;
+    color: #111827;
+    font-size: 24px;
+}
+
+.conversation-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.conversation-messages {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-height: 300px;
+}
+
+.message-bubble {
+    max-width: 70%;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.my-message {
+    align-self: flex-end;
+    background: #2563eb;
+    color: white;
+}
+
+.other-message {
+    align-self: flex-start;
+    background: #f1f5f9;
+    color: #111827;
+}
+
+.message-sender {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.message-text {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.message-time {
+    margin-top: 8px;
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.no-messages {
+    text-align: center;
+    color: #64748b;
+    padding: 50px 20px;
+}
+
+.reply-form {
+    padding: 25px 30px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.send-reply-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.send-reply-btn:hover {
+    background: #1d4ed8;
+}
+
+
+@media (max-width: 600px) {
+
+    .conversation-page {
+        padding: 30px 15px;
+    }
+
+    .conversation-header,
+    .conversation-messages,
+    .reply-form {
+        padding: 20px;
+    }
+
+    .message-bubble {
+        max-width: 85%;
+    }
+
+}

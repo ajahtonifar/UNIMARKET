@@ -1,0 +1,109 @@
+.dashboard-page {
+    padding: 60px 0;
+    background: #f8fafc;
+    min-height: 80vh;
+}
+
+.dashboard-header {
+    margin-bottom: 35px;
+}
+
+.dashboard-header h1 {
+    margin: 0 0 8px;
+    color: #111827;
+    font-size: 32px;
+}
+
+.dashboard-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* Statistics */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.stat-number {
+    color: #2563eb;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.stat-label {
+    margin-top: 5px;
+    color: #64748b;
+}
+
+
+/* Dashboard cards */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    display: block;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    border-color: #2563eb;
+}
+
+.dashboard-card h2 {
+    margin: 0 0 10px;
+    color: #111827;
+    font-size: 20px;
+}
+
+.dashboard-card p {
+    margin: 0 0 18px;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+.dashboard-card span {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .dashboard-page {
+        padding: 35px 15px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

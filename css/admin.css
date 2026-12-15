@@ -1,0 +1,314 @@
+/* =========================================
+   ADMIN DASHBOARD
+   ========================================= */
+
+.admin-page {
+    min-height: 80vh;
+    padding: 60px 20px;
+    background: #f8fafc;
+}
+
+.admin-header {
+    margin-bottom: 35px;
+}
+
+.admin-header h1 {
+    margin-bottom: 8px;
+    color: #111827;
+    font-size: 32px;
+}
+
+.admin-header p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   ADMIN STATISTICS
+   ========================================= */
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.admin-stat-card {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.admin-stat-number {
+    color: #2563eb;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.admin-stat-label {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   ADMIN ACTION CARDS
+   ========================================= */
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.admin-card {
+    display: block;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.admin-card:hover {
+    transform: translateY(-3px);
+    border-color: #2563eb;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.admin-card h2 {
+    margin-bottom: 10px;
+    color: #111827;
+    font-size: 20px;
+}
+
+.admin-card p {
+    margin-bottom: 15px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.admin-card span {
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   VERIFICATION / USERS TABLE
+   ========================================= */
+
+.verification-table-container {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.verification-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+}
+
+.verification-table th,
+.verification-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.verification-table th {
+    background: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+}
+
+.verification-table td {
+    color: #374151;
+}
+
+
+/* =========================================
+   STATUS BADGES
+   ========================================= */
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-badge.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-badge.verified {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-badge.rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+
+/* =========================================
+   ACTION BUTTONS
+   ========================================= */
+
+.approve-btn,
+.reject-btn {
+    display: inline-block;
+    padding: 7px 10px;
+    margin-right: 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.approve-btn {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.reject-btn {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.action-completed {
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   DELETE BUTTON
+   ========================================= */
+
+.delete-btn {
+    padding: 8px 14px;
+    border: 1px solid #fca5a5;
+    border-radius: 6px;
+    background: #fee2e2;
+    color: #991b1b;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.delete-btn:hover {
+    background: #fecaca;
+    color: #7f1d1d;
+}
+
+
+/* =========================================
+   ADMIN MESSAGES
+   ========================================= */
+
+.message {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+
+/* SUCCESS MESSAGE */
+
+.message.success {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+
+/* ERROR MESSAGE */
+
+.message.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+
+/* =========================================
+   EMPTY STATE
+   ========================================= */
+
+.no-verifications {
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.no-verifications h2 {
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+.no-verifications p {
+    color: #64748b;
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .admin-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .admin-page {
+        padding: 35px 15px;
+    }
+
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-header h1 {
+        font-size: 26px;
+    }
+
+    .message {
+        padding: 14px 16px;
+        font-size: 14px;
+    }
+}

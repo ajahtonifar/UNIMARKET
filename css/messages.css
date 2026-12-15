@@ -1,0 +1,128 @@
+.messages-page {
+    padding: 60px 0;
+    background: #f8fafc;
+    min-height: 80vh;
+}
+
+.messages-header {
+    margin-bottom: 30px;
+}
+
+.messages-header h1 {
+    margin: 0 0 8px;
+    color: #111827;
+    font-size: 32px;
+}
+
+.messages-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.messages-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.message-card-info {
+    flex: 1;
+}
+
+.message-card-info h3 {
+    margin: 0 0 8px;
+    color: #111827;
+}
+
+.message-product {
+    margin: 0 0 8px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.message-preview {
+    margin: 0 0 8px;
+    color: #374151;
+}
+
+.message-date {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.view-message-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.view-message-btn:hover {
+    background: #1d4ed8;
+}
+
+.no-messages {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.no-messages h2 {
+    margin-top: 0;
+    color: #111827;
+}
+
+.no-messages p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.browse-products-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.browse-products-btn:hover {
+    background: #1d4ed8;
+}
+
+
+@media (max-width: 600px) {
+
+    .messages-page {
+        padding: 30px 15px;
+    }
+
+    .message-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .view-message-btn {
+        display: block;
+        text-align: center;
+    }
+
+}
